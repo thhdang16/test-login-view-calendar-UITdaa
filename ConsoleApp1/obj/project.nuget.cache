@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "6Z9cx0e3qNY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\THAIHOANGHAIDANG\\OneDrive\\Máy tính\\sv\\Thiết kế hệ thống TMĐT\\Lab 4\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\THAIHOANGHAIDANG\\.nuget\\packages\\selenium.support\\4.38.0\\selenium.support.4.38.0.nupkg.sha512",
+    "C:\\Users\\THAIHOANGHAIDANG\\.nuget\\packages\\selenium.webdriver\\4.38.0\\selenium.webdriver.4.38.0.nupkg.sha512",
+    "C:\\Users\\THAIHOANGHAIDANG\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.17500\\selenium.webdriver.chromedriver.142.0.7444.17500.nupkg.sha512"
+  ],
+  "logs": []
+}
